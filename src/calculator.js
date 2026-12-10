@@ -41,8 +41,6 @@ function appendDecimal() {
     updateDisplay();
 }
 
-const unusedVariable = 100;
-
 function calculateResult(a, b, op) {
     switch (op) {
         case '+': return a + b;
