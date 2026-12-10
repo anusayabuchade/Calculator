@@ -1,4 +1,3 @@
-
 let currentInput = '0';
 let previousInput = '';
 let operator = '';
@@ -41,6 +40,8 @@ function appendDecimal() {
 
     updateDisplay();
 }
+
+const unusedVariable = 100;
 
 function calculateResult(a, b, op) {
     switch (op) {

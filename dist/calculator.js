@@ -1,4 +1,3 @@
-
 let currentInput = '0';
 let previousInput = '';
 let operator = '';
